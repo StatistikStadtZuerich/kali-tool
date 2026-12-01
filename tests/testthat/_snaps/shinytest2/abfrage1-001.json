@@ -1,0 +1,18 @@
+{
+  "input": {
+    "ActionButtonId": 0,
+    "input_module-gender_radio_button": "Alle",
+    "input_module-select_kreis": "Ganze Stadt",
+    "input_module-select_liste": "Alle Listen",
+    "input_module-select_year": "2026",
+    "input_module-suchfeld": "",
+    "input_module-wahlstatus_radio_button": "Alle",
+    "results_1-show_details": 0
+  },
+  "output": {
+
+  },
+  "export": {
+
+  }
+}

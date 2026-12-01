@@ -1,0 +1,48 @@
+Package: kali
+Title: Shiny App zu Kandidierenden des Zürcher Gemeinderates
+Version: 0.0.0.9000
+Authors@R: c(
+    person("Aline",
+      "Metzler",
+      role = c("aut", "cre"),
+      email = "aline.metzler@zuerich.ch"),
+    person("Statistik Stadt Zürich",
+      email = "statistik@zuerich.ch",
+      role = c("cph", "fnd")
+    ))
+Description: Golem-paketierte Shiny App zu den Kandidierenden des Zürcher Gemeinderates.
+License: MIT + file LICENSE
+Imports: 
+    config (>= 0.3.2),
+    data.table,
+    dplyr,
+    furrr,
+    golem (>= 0.4.1),
+    jsonlite,
+    openxlsx,
+    purrr,
+    reactable,
+    readxl,
+    rlang,
+    shiny (>= 1.9.0),
+    shinycssloaders,
+    shinyjs,
+    stringr,
+    tidyr,
+    zuericssstyle (>= 0.2.1)
+Encoding: UTF-8
+LazyData: true
+Suggests: 
+    devtools,
+    htmltools,
+    usethis,
+    pkgload,
+    shinytest2,
+    testthat (>= 3.0.0),
+    withr
+Depends: 
+    R (>= 4.1)
+Remotes: 
+    github::StatistikStadtZuerich/zuericssstyle
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
